@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+jinja2
+python-multipart
+itsdangerous
+torch
+transformers
+safetensors
+scikit-learn
+joblib
+pandas
+matplotlib
+seaborn
+scipy
+ipykernel
+kaggle
+tensorflow

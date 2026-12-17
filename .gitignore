@@ -1,0 +1,6 @@
+raw_email_dataset/
+*.zip
+*.docx
+esd/
+phishing_models/
+plots/
